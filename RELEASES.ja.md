@@ -44,7 +44,7 @@ MIDI 出力をサポートする外部サウンドドライバとの併用に対
 ## 3. 備考
 
 - scalekey は TSR（Terminate and Stay Resident）常駐プロセスとして動作します。
-- **[OPM Tone Editor 'Ｎ'](https://github.com/shimase68000/opm-tone-editor-n) v1.21** と組み合わせて利用することを前提に設計されています。\
+- **[OPM Tone Editor 'Ｎ'](https://github.com/shimase68000/opm-tone-editor-n)** と組み合わせて利用することを前提に設計されています。\
   エディタ側からは `oe.jsn` の `scalekey.midi_enable` で `-n` 相当の設定を行えます。\
   詳しくはエディタ側の [RELEASES](https://github.com/shimase68000/opm-tone-editor-n/blob/main/RELEASES.ja.md) をご覧ください。
 

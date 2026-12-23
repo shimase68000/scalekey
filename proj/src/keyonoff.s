@@ -52,7 +52,7 @@ note_keyon:
 	cmpi.w	#8,d1		; check poly count
 	bhi		exit_keyon
 
-;----- check channsel_use
+;----- check channel_use
 note_keyon_start:
 	lea		scalekey_channel_stat(pc),a2
 	lea		unison_flag(pc),a6
@@ -221,7 +221,7 @@ note_keyon_over:
 @@:
 	cmpi.b	#1,-(a5)
 	dbeq	d0,@b
-	bne		exit_keyon		; ??? illigal -> exit
+	bne		exit_keyon		; ??? illegal -> exit
 
 ;--- clear channel_order
 	move.w	d0,d2			; d2: channel no.
@@ -237,7 +237,7 @@ note_keyon_over:
 	bra		note_keyon_sub
 
 ;----------------------------------
-; deley keyon/off
+; delay keyon/off
 ;----------------------------------
 delay_keyonoff:
 	movem.l	d0-d3/d5/a5-a6,-(sp)
@@ -410,7 +410,7 @@ midi_note_keyoff_all:
 ;  [15:0]  keyoff wait count
 
 channel_policy:
-	.dc.w	0		; 0:sequencial 1:round_robin
+	.dc.w	0		; 0:sequential 1:round_robin
 
 channel_policy_over:
 	.dc.w	1		; 0:hold 1:over

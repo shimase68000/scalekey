@@ -50,7 +50,7 @@ MIDI output.
 
 - scalekey runs as a TSR (Terminate and Stay Resident) process.
 - It is designed to be used together with
-  **[OPM Tone Editor 'Ｎ'](https://github.com/shimase68000/opm-tone-editor-n) v1.21**.\
+  **[OPM Tone Editor 'Ｎ'](https://github.com/shimase68000/opm-tone-editor-n)**.\
   From the editor, `scalekey.midi_enable` in `oe.jsn` provides the equivalent of `-n`.\
   See the editor's
   [RELEASES](https://github.com/shimase68000/opm-tone-editor-n/blob/main/RELEASES.md)

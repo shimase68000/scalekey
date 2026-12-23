@@ -183,8 +183,8 @@ routine3:
 
 ;----------------------------------
 ; 04: shift/ctrl +12/-12
-;     d1.w: 0=SHIFT+/CTRL-
-;           1=SHIFT-/CTRL+
+;     d1.w: 0=SHIFT-/CTRL+
+;           1=SHIFT+/CTRL-
 ;----------------------------------
 routine4:
 	lea		note_oct_updown_shift_value(pc),a1
@@ -202,7 +202,7 @@ routine4:
 
 ;----------------------------------
 ; 05: channel assign policy
-;     d1.w: 0=sequencial / 1=round-robin
+;     d1.w: 0=sequential / 1=round-robin
 ;     d2.w: 0=hold / 1=over
 ;----------------------------------
 routine5:
