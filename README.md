@@ -106,7 +106,7 @@ To use it with OPM Tone Editor 'Ｎ', place `scalekey.r` somewhere on your `PATH
 
 - [OPM Tone Editor 'Ｎ'](https://github.com/shimase68000/opm-tone-editor-n) / [OPM Tone Editor 'Ｎ' Releases](https://github.com/shimase68000/opm-tone-editor-n/releases)
 
-OPM Tone Editor 'Ｎ' v1.21 works with scalekey v1.10 or later.\
+OPM Tone Editor 'Ｎ' works with scalekey v1.10 or later.\
 Using the editor-side equivalent of `-n` (`scalekey.midi_enable`) requires\
 scalekey v1.11 or later.
 

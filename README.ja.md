@@ -100,7 +100,7 @@ OPM Tone Editor 'Ｎ' と組み合わせて使う場合は、\
 
 - [OPM Tone Editor 'Ｎ'](https://github.com/shimase68000/opm-tone-editor-n) / [Releases](https://github.com/shimase68000/opm-tone-editor-n/releases)
 
-OPM Tone Editor 'Ｎ' v1.21 は scalekey v1.10 以降と組み合わせて動作します。\
+OPM Tone Editor 'Ｎ' は scalekey v1.10 以降と組み合わせて動作します。\
 Tone Editor 側から `-n` 相当の設定（`scalekey.midi_enable`）を使う場合は\
 scalekey v1.11 以降が必要です。
 
