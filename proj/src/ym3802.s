@@ -44,8 +44,9 @@ MCS_VECSTEP	.equ	2		; step between vector numbers.
 
 ; The YM3802 is an 8-bit device mapped on odd addresses, so the
 ; register window has a 2-byte stride and every access is move.b.
-; R1 is the bank select register: the meaning of R0 and R2-R7
-; depends on the bank currently selected.
+; R1 is the bank select register. R0-R3 are always
+; accessible (R3 clears interrupt requests); only the
+; meaning of R4-R7 depends on the bank currently selected.
 
 R0:	.ds.w	1
 R1:	.ds.w	1
